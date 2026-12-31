@@ -1,0 +1,33 @@
+{
+  "key": "NestoraStayPlans1",
+  "sectionType": "Why",
+  "folder": "why",
+  "name": "NestoraStayPlans1",
+  "editorFields": [
+    "sectionId",
+    "options"
+  ],
+  "defaultContent": {
+    "sectionId": "stays",
+    "options": [
+      {
+        "id": "students",
+        "eyebrow": "01 / LONG STAY",
+        "title": "STUDENTS",
+        "image": "assets/images/stay-students.webp",
+        "alt": "Students sharing a laptop and laughing",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      },
+      {
+        "id": "backpackers",
+        "eyebrow": "02 / SHORT STAY",
+        "title": "BACKPACKERS",
+        "image": "assets/images/stay-backpackers.webp",
+        "alt": "Travellers planning their day around a table",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      }
+    ]
+  }
+}

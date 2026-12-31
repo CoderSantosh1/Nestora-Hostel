@@ -1,0 +1,51 @@
+{
+  "key": "NestoraFacilities1",
+  "sectionType": "Gallery",
+  "folder": "gallery",
+  "name": "NestoraFacilities1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "facilities"
+  ],
+  "defaultContent": {
+    "sectionId": "facilities",
+    "eyebrow": "EVERYDAY COMFORTS",
+    "title": "FACILITIES",
+    "facilities": [
+      {
+        "id": "meals",
+        "title": "Meals",
+        "image": "assets/images/facility-meals.webp",
+        "hoverImage": "assets/images/facility-meals-hover.webp",
+        "alt": "Dining hall seen through wooden doors",
+        "hoverAlt": "Residents cooking a fresh meal"
+      },
+      {
+        "id": "laundry",
+        "title": "Laundry",
+        "image": "assets/images/facility-laundry.webp",
+        "hoverImage": "assets/images/facility-laundry-hover.webp",
+        "alt": "Row of washers and dryers",
+        "hoverAlt": "Washing machine in a tidy laundry corner"
+      },
+      {
+        "id": "study",
+        "title": "Study Hall",
+        "image": "assets/images/facility-study.webp",
+        "hoverImage": "assets/images/facility-study-hover.webp",
+        "alt": "Student working in a warm study hall",
+        "hoverAlt": "Long shelves of books under hanging lamps"
+      },
+      {
+        "id": "lockers",
+        "title": "Lockers",
+        "image": "assets/images/facility-lockers.webp",
+        "hoverImage": "assets/images/facility-lockers-hover.webp",
+        "alt": "Personal storage lockers",
+        "hoverAlt": "Numbered green lockers with locks"
+      }
+    ]
+  }
+}

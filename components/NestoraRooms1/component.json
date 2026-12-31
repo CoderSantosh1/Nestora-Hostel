@@ -1,0 +1,84 @@
+{
+  "key": "NestoraRooms1",
+  "sectionType": "Showcase",
+  "folder": "showcase",
+  "name": "NestoraRooms1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "autoPlayMs",
+    "controls",
+    "hoverAltSuffix",
+    "rooms"
+  ],
+  "defaultContent": {
+    "sectionId": "rooms",
+    "eyebrow": "CHOOSE YOUR BED",
+    "title": "OUR ROOMS",
+    "autoPlayMs": 2800,
+    "controls": {
+      "prevAriaLabel": "Previous room",
+      "nextAriaLabel": "Next room"
+    },
+    "hoverAltSuffix": "another view",
+    "rooms": [
+      {
+        "id": "six-bed",
+        "name": "6-Bed Mixed Dorm",
+        "details": "Bunk beds with reading lights and personal lockers",
+        "bedType": "From ₹450 / night",
+        "image": "assets/images/room-six-bed.webp",
+        "hoverImage": "assets/images/room-six-bed-hover.webp"
+      },
+      {
+        "id": "four-bed",
+        "name": "4-Bed Dorm",
+        "details": "Air-conditioned bunks with privacy curtains",
+        "bedType": "From ₹600 / night",
+        "image": "assets/images/room-four-bed.webp",
+        "hoverImage": "assets/images/room-four-bed-hover.webp"
+      },
+      {
+        "id": "twin",
+        "name": "Twin Sharing Room",
+        "details": "Two single beds, wardrobe and study desk",
+        "bedType": "From ₹8,500 / month",
+        "image": "assets/images/room-twin.webp",
+        "hoverImage": "assets/images/room-twin-hover.webp"
+      },
+      {
+        "id": "single",
+        "name": "Private Single Room",
+        "details": "Your own quiet room with a comfortable bed",
+        "bedType": "From ₹12,000 / month",
+        "image": "assets/images/room-single.webp",
+        "hoverImage": "assets/images/room-single-hover.webp"
+      },
+      {
+        "id": "girls",
+        "name": "Girls Only Dorm",
+        "details": "Secure floor with biometric entry",
+        "bedType": "From ₹7,000 / month",
+        "image": "assets/images/room-girls.webp",
+        "hoverImage": "assets/images/room-girls-hover.webp"
+      },
+      {
+        "id": "study",
+        "name": "Study Room Stay",
+        "details": "Desk, lamp and high-speed Wi-Fi for exam season",
+        "bedType": "From ₹9,000 / month",
+        "image": "assets/images/room-study.webp",
+        "hoverImage": "assets/images/room-study-hover.webp"
+      },
+      {
+        "id": "bunk-duo",
+        "name": "Deluxe Twin Room",
+        "details": "Roomy twin beds with extra storage",
+        "bedType": "From ₹10,500 / month",
+        "image": "assets/images/room-bunk-duo.webp",
+        "hoverImage": "assets/images/room-bunk-duo-hover.webp"
+      }
+    ]
+  }
+}

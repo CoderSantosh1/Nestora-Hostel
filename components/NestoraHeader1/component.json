@@ -1,0 +1,84 @@
+{
+  "key": "NestoraHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "NestoraHeader1",
+  "editorFields": [
+    "logo",
+    "logoAlt",
+    "homeHref",
+    "homeAriaLabel",
+    "leftNavAriaLabel",
+    "rightNavAriaLabel",
+    "mobileNavAriaLabel",
+    "openMenuAriaLabel",
+    "closeMenuAriaLabel",
+    "contactCta",
+    "navLinks",
+    "logoImage",
+    "image",
+    "scrollToTop"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/nestora-logo.webp",
+    "logoAlt": "Nestora Hostel",
+    "homeHref": "#home",
+    "homeAriaLabel": "Nestora Hostel Home",
+    "leftNavAriaLabel": "Primary Left Navigation",
+    "rightNavAriaLabel": "Primary Right Navigation",
+    "mobileNavAriaLabel": "Mobile Navigation Drawer",
+    "openMenuAriaLabel": "Open navigation menu",
+    "closeMenuAriaLabel": "Close navigation menu",
+    "contactCta": {
+      "label": "Book a Bed",
+      "href": "#contact"
+    },
+    "navLinks": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "rooms",
+        "label": "Rooms",
+        "href": "#rooms"
+      },
+      {
+        "id": "stays",
+        "label": "Stay Plans",
+        "href": "#stays"
+      },
+      {
+        "id": "spaces",
+        "label": "Spaces",
+        "href": "#spaces"
+      },
+      {
+        "id": "community",
+        "label": "Community",
+        "href": "#community"
+      },
+      {
+        "id": "facilities",
+        "label": "Facilities",
+        "href": "#facilities"
+      },
+      {
+        "id": "contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "logoImage": "assets/images/nestora-logo.webp",
+    "image": "assets/images/nestora-logo.webp",
+    "scrollToTop": {
+      "ariaLabel": "Scroll back to top"
+    }
+  }
+}

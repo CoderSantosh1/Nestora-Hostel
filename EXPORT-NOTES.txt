@@ -1,0 +1,11 @@
+Lestow Theme Upload package: Nestora Hostel
+Template key: nestora-hostel-20261231180000
+Category: hotel-travel
+
+Media is stored in assets/images and assets/videos.
+Photos: Unsplash (Unsplash License). The hero video is made from these photos.
+
+To upload:
+1) Ensure theme.json key is unique
+2) ZIP assets, components, lib, content.json, theme.json, EXPORT-NOTES.txt
+3) Upload at /admin/theme-upload

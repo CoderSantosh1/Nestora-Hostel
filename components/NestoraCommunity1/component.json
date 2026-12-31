@@ -1,0 +1,27 @@
+{
+  "key": "NestoraCommunity1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "NestoraCommunity1",
+  "editorFields": [
+    "sectionId",
+    "title",
+    "tagline",
+    "zoomScale",
+    "image",
+    "imageAlt",
+    "cta"
+  ],
+  "defaultContent": {
+    "sectionId": "community",
+    "title": "COMMUNITY",
+    "tagline": "Rooftop evenings and new friends",
+    "zoomScale": 2.4,
+    "image": "assets/images/community-rooftop.webp",
+    "imageAlt": "Hostel residents enjoying music on the rooftop",
+    "cta": {
+      "label": "BOOK A VISIT",
+      "href": "#contact"
+    }
+  }
+}

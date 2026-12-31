@@ -1,0 +1,122 @@
+{
+  "key": "NestoraFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "NestoraFooter1",
+  "editorFields": [
+    "logo",
+    "logoAlt",
+    "homeHref",
+    "homeAriaLabel",
+    "description",
+    "socialAriaPrefix",
+    "socialLinks",
+    "stayTitle",
+    "stayLinks",
+    "hostelTitle",
+    "hostelLinks",
+    "visitTitle",
+    "copyrightPrefix",
+    "copyrightCompany",
+    "designedByPrefix",
+    "designedByName",
+    "designedByHref",
+    "logoImage",
+    "image",
+    "brand"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/nestora-logo.webp",
+    "logoAlt": "Nestora Hostel",
+    "homeHref": "#home",
+    "homeAriaLabel": "Nestora Hostel Home",
+    "description": "Comfortable dorms and private rooms for students, interns and travellers, with meals, Wi-Fi and round-the-clock security.",
+    "socialAriaPrefix": "Nestora",
+    "socialLinks": [
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "href": "https://instagram.com",
+        "icon": "instagram"
+      },
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "href": "https://facebook.com",
+        "icon": "facebook"
+      },
+      {
+        "id": "youtube",
+        "label": "YouTube",
+        "href": "https://youtube.com",
+        "icon": "youtube"
+      },
+      {
+        "id": "twitter",
+        "label": "Twitter",
+        "href": "https://x.com",
+        "icon": "twitter"
+      }
+    ],
+    "stayTitle": "Stay",
+    "stayLinks": [
+      {
+        "id": "footer-home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "footer-about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "footer-rooms",
+        "label": "Rooms",
+        "href": "#rooms"
+      },
+      {
+        "id": "footer-stays",
+        "label": "Stay Plans",
+        "href": "#stays"
+      }
+    ],
+    "hostelTitle": "Hostel",
+    "hostelLinks": [
+      {
+        "id": "footer-spaces",
+        "label": "Spaces",
+        "href": "#spaces"
+      },
+      {
+        "id": "footer-community",
+        "label": "Community",
+        "href": "#community"
+      },
+      {
+        "id": "footer-facilities",
+        "label": "Facilities",
+        "href": "#facilities"
+      },
+      {
+        "id": "footer-contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "visitTitle": "Visit Us",
+    "copyrightPrefix": "Copyright ©",
+    "copyrightCompany": "Nestora Hostel. All Rights Reserved.",
+    "designedByPrefix": "Designed by",
+    "designedByName": "Lestow",
+    "designedByHref": "https://lestow.com",
+    "logoImage": "assets/images/nestora-logo.webp",
+    "image": "assets/images/nestora-logo.webp",
+    "brand": {
+      "phone": "+910000000000",
+      "email": "hello@nestorahostel.example",
+      "emailHref": "mailto:hello@nestorahostel.example",
+      "fullAddress": "12 College Road, Near Central Library, Pune, Maharashtra 411004, India"
+    }
+  }
+}

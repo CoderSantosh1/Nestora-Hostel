@@ -1,0 +1,35 @@
+{
+  "key": "NestoraContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "NestoraContact1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "image",
+    "imageAlt",
+    "form"
+  ],
+  "defaultContent": {
+    "sectionId": "contact",
+    "eyebrow": "BOOK YOUR STAY",
+    "title": "CONTACT",
+    "image": "assets/images/contact-reception.webp",
+    "imageAlt": "Nestora Hostel reception desk",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Email",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Room type and move-in date",
+      "submitLabel": "SEND",
+      "successBadge": "Message Received",
+      "successGreetingPrefix": "Thank you,",
+      "successTextBefore": "Our Nestora team will reply to",
+      "successTextAfter": "shortly.",
+      "resetLabel": "Send Another"
+    }
+  }
+}

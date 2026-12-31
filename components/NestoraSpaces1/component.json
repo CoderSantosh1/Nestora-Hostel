@@ -1,0 +1,37 @@
+{
+  "key": "NestoraSpaces1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "NestoraSpaces1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "spaces"
+  ],
+  "defaultContent": {
+    "sectionId": "spaces",
+    "eyebrow": "SHARED SPACES",
+    "title": "OUR SPACES",
+    "spaces": [
+      {
+        "id": "common",
+        "title": "COMMON LOUNGE",
+        "image": "assets/images/space-common.webp",
+        "alt": "Bright common lounge with a painted wall"
+      },
+      {
+        "id": "kitchen",
+        "title": "SHARED KITCHEN",
+        "image": "assets/images/space-kitchen.webp",
+        "alt": "Friends cooking together in the shared kitchen"
+      },
+      {
+        "id": "library",
+        "title": "READING LIBRARY",
+        "image": "assets/images/space-library.webp",
+        "alt": "Quiet library with shelves and reading tables"
+      }
+    ]
+  }
+}

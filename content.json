@@ -1,0 +1,424 @@
+{
+  "sections": {
+    "Header": {
+      "NestoraHeader1": {
+        "logo": "assets/images/nestora-logo.webp",
+        "logoAlt": "Nestora Hostel",
+        "homeHref": "#home",
+        "homeAriaLabel": "Nestora Hostel Home",
+        "leftNavAriaLabel": "Primary Left Navigation",
+        "rightNavAriaLabel": "Primary Right Navigation",
+        "mobileNavAriaLabel": "Mobile Navigation Drawer",
+        "openMenuAriaLabel": "Open navigation menu",
+        "closeMenuAriaLabel": "Close navigation menu",
+        "contactCta": {
+          "label": "Book a Bed",
+          "href": "#contact"
+        },
+        "navLinks": [
+          {
+            "id": "home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "rooms",
+            "label": "Rooms",
+            "href": "#rooms"
+          },
+          {
+            "id": "stays",
+            "label": "Stay Plans",
+            "href": "#stays"
+          },
+          {
+            "id": "spaces",
+            "label": "Spaces",
+            "href": "#spaces"
+          },
+          {
+            "id": "community",
+            "label": "Community",
+            "href": "#community"
+          },
+          {
+            "id": "facilities",
+            "label": "Facilities",
+            "href": "#facilities"
+          },
+          {
+            "id": "contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "logoImage": "assets/images/nestora-logo.webp",
+        "image": "assets/images/nestora-logo.webp",
+        "scrollToTop": {
+          "ariaLabel": "Scroll back to top"
+        }
+      }
+    },
+    "Hero": {
+      "NestoraHero1": {
+        "sectionId": "home",
+        "ariaLabel": "Nestora Hostel Showcase",
+        "video": "assets/videos/hero-hostel.mp4",
+        "videoType": "video/mp4"
+      }
+    },
+    "About": {
+      "NestoraAbout1": {
+        "sectionId": "about",
+        "eyebrow": "ABOUT US",
+        "titleLine1": "A HOME AWAY",
+        "titleLine2": "FROM HOME",
+        "tagline": "Safe, friendly and affordable stays for students and travellers since 2015.",
+        "description": "Nestora brings together clean dorms, private rooms, home-style meals and quiet study corners under one roof, so you can focus on your goals and still make friends for life.",
+        "stats": [
+          {
+            "id": "years",
+            "target": 10,
+            "suffix": "+",
+            "line1": "Years of",
+            "line2": "Hosting"
+          },
+          {
+            "id": "beds",
+            "target": 240,
+            "suffix": "+",
+            "line1": "Comfy",
+            "line2": "Beds"
+          },
+          {
+            "id": "residents",
+            "target": 3000,
+            "suffix": "+",
+            "line1": "Happy",
+            "line2": "Residents"
+          }
+        ],
+        "cta": {
+          "label": "CONTACT US",
+          "href": "#contact"
+        },
+        "images": {
+          "lounge": {
+            "key": "assets/images/about-lounge.webp",
+            "alt": "Cosy hostel lounge with string lights and a long dining table"
+          },
+          "dorm": {
+            "key": "assets/images/about-dorm.webp",
+            "alt": "Sunlit dorm room with wooden bunk beds"
+          },
+          "study": {
+            "key": "assets/images/about-study.webp",
+            "alt": "Residents studying together with their laptops"
+          }
+        }
+      }
+    },
+    "Showcase": {
+      "NestoraRooms1": {
+        "sectionId": "rooms",
+        "eyebrow": "CHOOSE YOUR BED",
+        "title": "OUR ROOMS",
+        "autoPlayMs": 2800,
+        "controls": {
+          "prevAriaLabel": "Previous room",
+          "nextAriaLabel": "Next room"
+        },
+        "hoverAltSuffix": "another view",
+        "rooms": [
+          {
+            "id": "six-bed",
+            "name": "6-Bed Mixed Dorm",
+            "details": "Bunk beds with reading lights and personal lockers",
+            "bedType": "From ₹450 / night",
+            "image": "assets/images/room-six-bed.webp",
+            "hoverImage": "assets/images/room-six-bed-hover.webp"
+          },
+          {
+            "id": "four-bed",
+            "name": "4-Bed Dorm",
+            "details": "Air-conditioned bunks with privacy curtains",
+            "bedType": "From ₹600 / night",
+            "image": "assets/images/room-four-bed.webp",
+            "hoverImage": "assets/images/room-four-bed-hover.webp"
+          },
+          {
+            "id": "twin",
+            "name": "Twin Sharing Room",
+            "details": "Two single beds, wardrobe and study desk",
+            "bedType": "From ₹8,500 / month",
+            "image": "assets/images/room-twin.webp",
+            "hoverImage": "assets/images/room-twin-hover.webp"
+          },
+          {
+            "id": "single",
+            "name": "Private Single Room",
+            "details": "Your own quiet room with a comfortable bed",
+            "bedType": "From ₹12,000 / month",
+            "image": "assets/images/room-single.webp",
+            "hoverImage": "assets/images/room-single-hover.webp"
+          },
+          {
+            "id": "girls",
+            "name": "Girls Only Dorm",
+            "details": "Secure floor with biometric entry",
+            "bedType": "From ₹7,000 / month",
+            "image": "assets/images/room-girls.webp",
+            "hoverImage": "assets/images/room-girls-hover.webp"
+          },
+          {
+            "id": "study",
+            "name": "Study Room Stay",
+            "details": "Desk, lamp and high-speed Wi-Fi for exam season",
+            "bedType": "From ₹9,000 / month",
+            "image": "assets/images/room-study.webp",
+            "hoverImage": "assets/images/room-study-hover.webp"
+          },
+          {
+            "id": "bunk-duo",
+            "name": "Deluxe Twin Room",
+            "details": "Roomy twin beds with extra storage",
+            "bedType": "From ₹10,500 / month",
+            "image": "assets/images/room-bunk-duo.webp",
+            "hoverImage": "assets/images/room-bunk-duo-hover.webp"
+          }
+        ]
+      }
+    },
+    "Why": {
+      "NestoraStayPlans1": {
+        "sectionId": "stays",
+        "options": [
+          {
+            "id": "students",
+            "eyebrow": "01 / LONG STAY",
+            "title": "STUDENTS",
+            "image": "assets/images/stay-students.webp",
+            "alt": "Students sharing a laptop and laughing",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          },
+          {
+            "id": "backpackers",
+            "eyebrow": "02 / SHORT STAY",
+            "title": "BACKPACKERS",
+            "image": "assets/images/stay-backpackers.webp",
+            "alt": "Travellers planning their day around a table",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          }
+        ]
+      }
+    },
+    "Services": {
+      "NestoraSpaces1": {
+        "sectionId": "spaces",
+        "eyebrow": "SHARED SPACES",
+        "title": "OUR SPACES",
+        "spaces": [
+          {
+            "id": "common",
+            "title": "COMMON LOUNGE",
+            "image": "assets/images/space-common.webp",
+            "alt": "Bright common lounge with a painted wall"
+          },
+          {
+            "id": "kitchen",
+            "title": "SHARED KITCHEN",
+            "image": "assets/images/space-kitchen.webp",
+            "alt": "Friends cooking together in the shared kitchen"
+          },
+          {
+            "id": "library",
+            "title": "READING LIBRARY",
+            "image": "assets/images/space-library.webp",
+            "alt": "Quiet library with shelves and reading tables"
+          }
+        ]
+      }
+    },
+    "Banner": {
+      "NestoraCommunity1": {
+        "sectionId": "community",
+        "title": "COMMUNITY",
+        "tagline": "Rooftop evenings and new friends",
+        "zoomScale": 2.4,
+        "image": "assets/images/community-rooftop.webp",
+        "imageAlt": "Hostel residents enjoying music on the rooftop",
+        "cta": {
+          "label": "BOOK A VISIT",
+          "href": "#contact"
+        }
+      }
+    },
+    "Gallery": {
+      "NestoraFacilities1": {
+        "sectionId": "facilities",
+        "eyebrow": "EVERYDAY COMFORTS",
+        "title": "FACILITIES",
+        "facilities": [
+          {
+            "id": "meals",
+            "title": "Meals",
+            "image": "assets/images/facility-meals.webp",
+            "hoverImage": "assets/images/facility-meals-hover.webp",
+            "alt": "Dining hall seen through wooden doors",
+            "hoverAlt": "Residents cooking a fresh meal"
+          },
+          {
+            "id": "laundry",
+            "title": "Laundry",
+            "image": "assets/images/facility-laundry.webp",
+            "hoverImage": "assets/images/facility-laundry-hover.webp",
+            "alt": "Row of washers and dryers",
+            "hoverAlt": "Washing machine in a tidy laundry corner"
+          },
+          {
+            "id": "study",
+            "title": "Study Hall",
+            "image": "assets/images/facility-study.webp",
+            "hoverImage": "assets/images/facility-study-hover.webp",
+            "alt": "Student working in a warm study hall",
+            "hoverAlt": "Long shelves of books under hanging lamps"
+          },
+          {
+            "id": "lockers",
+            "title": "Lockers",
+            "image": "assets/images/facility-lockers.webp",
+            "hoverImage": "assets/images/facility-lockers-hover.webp",
+            "alt": "Personal storage lockers",
+            "hoverAlt": "Numbered green lockers with locks"
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "NestoraContact1": {
+        "sectionId": "contact",
+        "eyebrow": "BOOK YOUR STAY",
+        "title": "CONTACT",
+        "image": "assets/images/contact-reception.webp",
+        "imageAlt": "Nestora Hostel reception desk",
+        "form": {
+          "nameLabel": "Name",
+          "namePlaceholder": "Name",
+          "emailLabel": "Email",
+          "emailPlaceholder": "Email",
+          "messageLabel": "Message",
+          "messagePlaceholder": "Room type and move-in date",
+          "submitLabel": "SEND",
+          "successBadge": "Message Received",
+          "successGreetingPrefix": "Thank you,",
+          "successTextBefore": "Our Nestora team will reply to",
+          "successTextAfter": "shortly.",
+          "resetLabel": "Send Another"
+        }
+      }
+    },
+    "Footer": {
+      "NestoraFooter1": {
+        "logo": "assets/images/nestora-logo.webp",
+        "logoAlt": "Nestora Hostel",
+        "homeHref": "#home",
+        "homeAriaLabel": "Nestora Hostel Home",
+        "description": "Comfortable dorms and private rooms for students, interns and travellers, with meals, Wi-Fi and round-the-clock security.",
+        "socialAriaPrefix": "Nestora",
+        "socialLinks": [
+          {
+            "id": "instagram",
+            "label": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "id": "facebook",
+            "label": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "id": "youtube",
+            "label": "YouTube",
+            "href": "https://youtube.com",
+            "icon": "youtube"
+          },
+          {
+            "id": "twitter",
+            "label": "Twitter",
+            "href": "https://x.com",
+            "icon": "twitter"
+          }
+        ],
+        "stayTitle": "Stay",
+        "stayLinks": [
+          {
+            "id": "footer-home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "footer-about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "footer-rooms",
+            "label": "Rooms",
+            "href": "#rooms"
+          },
+          {
+            "id": "footer-stays",
+            "label": "Stay Plans",
+            "href": "#stays"
+          }
+        ],
+        "hostelTitle": "Hostel",
+        "hostelLinks": [
+          {
+            "id": "footer-spaces",
+            "label": "Spaces",
+            "href": "#spaces"
+          },
+          {
+            "id": "footer-community",
+            "label": "Community",
+            "href": "#community"
+          },
+          {
+            "id": "footer-facilities",
+            "label": "Facilities",
+            "href": "#facilities"
+          },
+          {
+            "id": "footer-contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "visitTitle": "Visit Us",
+        "copyrightPrefix": "Copyright ©",
+        "copyrightCompany": "Nestora Hostel. All Rights Reserved.",
+        "designedByPrefix": "Designed by",
+        "designedByName": "Lestow",
+        "designedByHref": "https://lestow.com",
+        "logoImage": "assets/images/nestora-logo.webp",
+        "image": "assets/images/nestora-logo.webp",
+        "brand": {
+          "phone": "+910000000000",
+          "email": "hello@nestorahostel.example",
+          "emailHref": "mailto:hello@nestorahostel.example",
+          "fullAddress": "12 College Road, Near Central Library, Pune, Maharashtra 411004, India"
+        }
+      }
+    }
+  }
+}

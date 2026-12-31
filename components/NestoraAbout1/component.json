@@ -1,0 +1,66 @@
+{
+  "key": "NestoraAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "NestoraAbout1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "titleLine1",
+    "titleLine2",
+    "tagline",
+    "description",
+    "stats",
+    "cta",
+    "images"
+  ],
+  "defaultContent": {
+    "sectionId": "about",
+    "eyebrow": "ABOUT US",
+    "titleLine1": "A HOME AWAY",
+    "titleLine2": "FROM HOME",
+    "tagline": "Safe, friendly and affordable stays for students and travellers since 2015.",
+    "description": "Nestora brings together clean dorms, private rooms, home-style meals and quiet study corners under one roof, so you can focus on your goals and still make friends for life.",
+    "stats": [
+      {
+        "id": "years",
+        "target": 10,
+        "suffix": "+",
+        "line1": "Years of",
+        "line2": "Hosting"
+      },
+      {
+        "id": "beds",
+        "target": 240,
+        "suffix": "+",
+        "line1": "Comfy",
+        "line2": "Beds"
+      },
+      {
+        "id": "residents",
+        "target": 3000,
+        "suffix": "+",
+        "line1": "Happy",
+        "line2": "Residents"
+      }
+    ],
+    "cta": {
+      "label": "CONTACT US",
+      "href": "#contact"
+    },
+    "images": {
+      "lounge": {
+        "key": "assets/images/about-lounge.webp",
+        "alt": "Cosy hostel lounge with string lights and a long dining table"
+      },
+      "dorm": {
+        "key": "assets/images/about-dorm.webp",
+        "alt": "Sunlit dorm room with wooden bunk beds"
+      },
+      "study": {
+        "key": "assets/images/about-study.webp",
+        "alt": "Residents studying together with their laptops"
+      }
+    }
+  }
+}

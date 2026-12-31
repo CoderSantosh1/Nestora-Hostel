@@ -1,0 +1,18 @@
+{
+  "key": "NestoraHero1",
+  "sectionType": "Hero",
+  "folder": "hero",
+  "name": "NestoraHero1",
+  "editorFields": [
+    "sectionId",
+    "ariaLabel",
+    "video",
+    "videoType"
+  ],
+  "defaultContent": {
+    "sectionId": "home",
+    "ariaLabel": "Nestora Hostel Showcase",
+    "video": "assets/videos/hero-hostel.mp4",
+    "videoType": "video/mp4"
+  }
+}
